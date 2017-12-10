@@ -36,6 +36,9 @@ The methods of Class MyList:
 * [] (__setitem__): set the node value according to the index
   * parameters: index
   * return value: None
+* delete: unfinished
+* sort: unfinished
 
-### My ideas
+
+### My improvements
 During my programming, I find the logic of looking for the Node according to the index has been duplicated in several methods, e.g. get, insert, index, so I plan to abstract it as a common private function.
